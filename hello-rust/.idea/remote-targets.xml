@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteTargetsManager">
+    <targets>
+      <target name="WSL - archlinux" type="wsl" uuid="5e44df77-c504-42d8-b9d2-97690a432e47">
+        <config>
+          <option name="distributionMsId" value="archlinux" />
+          <option name="projectRootOnTarget" value="{exitCode=0, timeout=false, cancelled=false, stdout=/tmp/tmp.h9xXC0TfjB&#13;&#10;, stderr=}/hello-rust" />
+        </config>
+        <ContributedStateBase type="RsLanguageRuntime">
+          <config>
+            <option name="cargoPath" value="bash: /usr/bin/which: No such file or directory" />
+            <option name="cargoVersion" value="bash: bash: /usr/bin/which: No such file or directory: No such file or directory" />
+            <option name="rustcPath" value="bash: /usr/bin/which: No such file or directory" />
+            <option name="rustcVersion" value="bash: bash: /usr/bin/which: No such file or directory: No such file or directory" />
+          </config>
+        </ContributedStateBase>
+      </target>
+    </targets>
+  </component>
+</project>
